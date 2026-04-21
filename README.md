@@ -89,7 +89,7 @@ LinkedIn
 https://www.linkedin.com/in/shane-sebastian-lee-5396662b3
 
 Portfolio
-https://sites.google.com/view/shanesportfolioo
+https://shane-portfolio-self.vercel.app/
 
 ---
 
